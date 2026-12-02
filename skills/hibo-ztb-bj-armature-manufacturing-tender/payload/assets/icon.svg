@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="48" x2="0" y2="976">
+      <stop offset="0" stop-color="#16212C"/>
+      <stop offset="1" stop-color="#2F4C61"/>
+    </linearGradient>
+  </defs>
+
+  <!-- folded-corner tender document base -->
+  <rect x="48" y="48" width="928" height="928" rx="150" fill="url(#bg)"/>
+  <path d="M820 48 L976 48 L976 206 Z" fill="#5C7C93"/>
+  <path d="M820 48 L976 206 L820 206 Z" fill="#8FB0C6"/>
+
+  <!-- ground line -->
+  <rect x="196" y="872" width="632" height="20" rx="10" fill="#F2C14E"/>
+
+  <!-- white hollow gear (manufacturing / processing) -->
+  <path d="M 714.0 545.0 L 750.11 575.08 L 735.15 633.35 L 689.01 642.31 L 675.42 663.73 L 675.42 663.73 L 686.95 709.29 L 640.6 747.64 L 598.01 727.78 L 574.42 737.11 L 574.42 737.11 L 556.97 780.75 L 496.93 784.53 L 474.15 743.42 L 449.58 737.11 L 449.58 737.11 L 409.81 762.16 L 359.02 729.92 L 364.75 683.28 L 348.58 663.73 L 348.58 663.73 L 301.69 660.62 L 279.54 604.69 L 311.59 570.32 L 310.0 545.0 L 310.0 545.0 L 273.89 514.92 L 288.85 456.65 L 334.99 447.69 L 348.58 426.27 L 348.58 426.27 L 337.05 380.71 L 383.4 342.36 L 425.99 362.22 L 449.58 352.89 L 449.58 352.89 L 467.03 309.25 L 527.07 305.47 L 549.85 346.58 L 574.42 352.89 L 574.42 352.89 L 614.19 327.84 L 664.98 360.08 L 659.25 406.72 L 675.42 426.27 L 675.42 426.27 L 722.31 429.38 L 744.46 485.31 L 712.41 519.68 L 714.0 545.0 Z" fill="#FFFFFF"/>
+  <circle cx="512" cy="545" r="176" fill="url(#bg)"/>
+
+  <!-- copper armature windings inside the hub -->
+  <ellipse cx="448" cy="545" rx="72" ry="112" fill="none" stroke="#E08A4E" stroke-width="28"/>
+  <ellipse cx="512" cy="545" rx="72" ry="112" fill="none" stroke="#E08A4E" stroke-width="28"/>
+  <ellipse cx="576" cy="545" rx="72" ry="112" fill="none" stroke="#E08A4E" stroke-width="28"/>
+  <circle cx="512" cy="545" r="26" fill="#E08A4E"/>
+</svg>
